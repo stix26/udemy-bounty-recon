@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    
+        <sitemap>
+            <loc>https://www.udemy.com/sitemap/navigation.xml</loc>
+            
+        </sitemap>
+    
+        <sitemap>
+            <loc>https://www.udemy.com/sitemap/courses.xml</loc>
+            
+        </sitemap>
+    
+        <sitemap>
+            <loc>https://www.udemy.com/sitemap/courses.xml?p=2</loc>
+            
+        </sitemap>
+    
+        <sitemap>
+            <loc>https://www.udemy.com/sitemap/courses.xml?p=3</loc>
+            
+        </sitemap>
+    
+        <sitemap>
+            <loc>https://www.udemy.com/sitemap/courses.xml?p=4</loc>
+            
+        </sitemap>
+    
+        <sitemap>
+            <loc>https://www.udemy.com/sitemap/courses.xml?p=5</loc>

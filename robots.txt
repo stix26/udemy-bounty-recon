@@ -1,0 +1,20 @@
+#2026-03-16: Allow Baidu but limit crawl frequency
+User-agent: Baiduspider
+Crawl-delay: 10
+
+#Allow LinkedIn only to see completion certificates
+User-agent: LinkedInBot
+Allow: /certificate/
+
+#2026-03-16: Fix faceted URL wildcard, remove redundancies.
+User-Agent: *
+Disallow: /404/
+Disallow: /*?
+Disallow: /api-2.0/
+Disallow: /api/
+Disallow: /buy/
+Disallow: /cart/
+Disallow: /category/
+Disallow: /certificate/
+Disallow: /collection/
+Disallow: /course/reviews-popup/
